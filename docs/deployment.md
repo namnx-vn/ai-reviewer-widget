@@ -57,7 +57,9 @@ AI data-governance configuration:
 
 - Only GitHub patch data is sent to the provider; files without patches are omitted.
 - Credential-like values are redacted and the payload is bounded before transmission.
-- `AI_TIMEOUT_MS` is constrained to 1–120 seconds and defaults to 15 seconds.
+- `AI_TIMEOUT_MS` is constrained to 1–120 seconds and defaults to 15 seconds for `openai` and 60 seconds for `anthropic` (current Claude models think before answering by default).
+- `AI_PROVIDER` selects `openai` (default) or `anthropic`; any other value is rejected. The same `AI_API_KEY`, `AI_MODEL`, `AI_TIMEOUT_MS` and `AI_REVIEW_MODE` settings apply to both providers.
+- Each provider has its own default endpoint (`https://api.openai.com/v1` and `https://api.anthropic.com/v1`). Only the selected provider's default is accepted without allowlisting, so an API key is never sent to another provider's host by accident.
 - Custom `AI_BASE_URL` values must use HTTPS and be explicitly listed in `AI_ALLOWED_BASE_URLS`.
 
 ## Not currently implemented

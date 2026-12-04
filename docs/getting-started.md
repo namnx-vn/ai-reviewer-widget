@@ -48,6 +48,8 @@ npm run test:e2e
 | `GITHUB_REPOSITORY` | Repository in `owner/repo` format. | `example/example-repo` |
 | `PR_NUMBER` | Positive pull-request number. | `123` |
 | `AI_API_KEY` | AI-provider credential used by provider factory/workflow. | `provider-key-from-secret-store` |
+| `AI_PROVIDER` | Optional. `openai` (default) or `anthropic`. | `anthropic` |
+| `AI_MODEL` | Optional model override. Defaults to `gpt-4o-mini` for `openai` and `claude-sonnet-5-5` for `anthropic`. | `claude-haiku-5-5` |
 
 GitHub Actions also supplies `HEAD_SHA`, although the current `scripts/review-pr.ts` obtains the PR head SHA from GitHub and does not directly read `HEAD_SHA`.
 

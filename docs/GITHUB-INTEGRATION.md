@@ -50,6 +50,7 @@ It runs for pull-request `opened`, `synchronize`, and `reopened` events and uses
 - `GITHUB_REPOSITORY`: `owner/repo` repository selector.
 - `PR_NUMBER`: positive integer PR number.
 - `AI_API_KEY`: AI-provider credential used by the workflow/provider factory.
+- `AI_PROVIDER`, `AI_MODEL`: optional provider (`openai` or `anthropic`, default `openai`) and model selection read by the provider factory. The current `ai-review.yml` forwards only `AI_API_KEY` and `AI_REVIEW_MODE`; add `AI_PROVIDER` (and `AI_MODEL`) to the review step's `env` to use them in Actions.
 - `HEAD_SHA`: supplied by the workflow; the current script independently obtains the PR head SHA from GitHub.
 
 ## Boundary rules

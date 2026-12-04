@@ -14,7 +14,7 @@ The browser UI is currently a **demo presentation surface** backed by a static `
 - Architecture analysis and micro-frontend boundary checks.
 - React intelligence for hooks, rendering, state, performance, context, patterns, Next.js App Router/RSC, integration, and hardening.
 - Security analysis with rule registry/engine, taint-flow analysis, interprocedural analysis, supply-chain analysis, compliance mapping, security profiles, and quality gates.
-- Optional AI review through a provider abstraction with normalized findings.
+- Optional AI review through a provider abstraction (OpenAI-compatible and Anthropic providers) with normalized findings.
 - Review aggregation, deduplication/scoring/decision orchestration.
 - GitHub pull-request retrieval, changed-line filtering, Check Runs, and PR review output.
 - Vitest unit/integration tests and Playwright end-to-end tests.
